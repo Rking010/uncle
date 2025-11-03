@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Annual Fest 2025 - Cultural Committee</title>
+  <style>
+    /* ---------- GLOBAL STYLES ---------- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #e0f4ff;
+      color: #033e6b;
+      overflow-x: hidden;
+    }
+
+    header {
+      background: linear-gradient(135deg, #60aefb, #97d9f9);
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    }
+
+    header h1 {
+      font-size: 2rem;
+      letter-spacing: 2px;
+    }
+
+    nav {
+      margin-top: 1rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 1rem;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffe600;
+    }
+
+    section {
+      padding: 4rem 10%;
+      text-align: center;
+    }
+
+    section h2 {
+      color: #033e6b;
+      margin-bottom: 1.5rem;
+      font-size: 1.8rem;
+      border-bottom: 3px solid #60aefb;
+      display: inline-block;
+      padding-bottom: 0.5rem;
+    }
+
+    .event-list, .schedule {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      padding: 1.5rem;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+    }
+
+    footer {
+      background: #60aefb;
+      color: white;
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+
+    .contact-info p {
+      margin: 0.3rem 0;
+    }
+
+    /* ---------- DYNAMIC EFFECTS ---------- */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    }
+
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ---------- RESPONSIVE ---------- */
+    @media (max-width: 768px) {
+      header h1 { font-size: 1.5rem; }
+      nav a { display: inline-block; margin: 0.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🌟 College Annual Fest 2025 🌟</h1>
+    <p>Organized by the Cultural Committee</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#events">Events</a>
+      <a href="#schedule">Schedule</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- About Section -->
+  <section id="about" class="fade-in">
+    <h2>About the Fest</h2>
+    <p>Welcome to the grand annual cultural fest of our college! A celebration of art, music, dance, creativity, and togetherness. 
+       Join us for a 3-day extravaganza filled with competitions, performances, workshops, and unforgettable memories.</p>
+  </section>
+
+  <!-- Events Section -->
+  <section id="events" class="fade-in">
+    <h2>Event Highlights</h2>
+    <div class="event-list">
+      <div class="card">
+        <h3>🎤 Battle of Bands</h3>
+        <p>Feel the rhythm as top college bands rock the stage with electrifying performances.</p>
+      </div>
+      <div class="card">
+        <h3>💃 Dance Fiesta</h3>
+        <p>Show off your moves in solo and group dance battles. Let your passion speak through motion!</p>
+      </div>
+      <div class="card">
+        <h3>🎭 Dramatics</h3>
+        <p>A stage for expression, creativity, and storytelling through drama and skits.</p>
+      </div>
+      <div class="card">
+        <h3>🎨 Art & Craft Expo</h3>
+        <p>Explore and exhibit creativity through painting, sketching, and handmade crafts.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Schedule Section -->
+  <section id="schedule" class="fade-in">
+    <h2>Event Schedule</h2>
+    <div class="schedule">
+      <div class="card">
+        <h3>Day 1 - Inauguration</h3>
+        <p>🕘 9:00 AM - Opening Ceremony</p>
+        <p>🎶 Band Performances</p>
+      </div>
+      <div class="card">
+        <h3>Day 2 - Competitions</h3>
+        <p>🕙 10:00 AM - Dance & Drama Events</p>
+        <p>🎤 Singing Contest</p>
+      </div>
+      <div class="card">
+        <h3>Day 3 - Closing Ceremony</h3>
+        <p>🏆 Prize Distribution</p>
+        <p>🎉 DJ Night & Celebration</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="fade-in">
+    <h2>Contact Us</h2>
+    <div class="contact-info">
+      <p>📧 Email: <a href="mailto:culturalcommittee@college.edu">culturalcommittee@college.edu</a></p>
+      <p>📞 Phone: +91 98765 43210</p>
+      <p>📍 Venue: College Auditorium, ABC College Campus</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 College Cultural Committee | Designed with 💙</p>
+  </footer>
+
+  <script>
+    // Fade-in animation when scrolling
+    const fadeElements = document.querySelectorAll('.fade-in');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.2 });
+
+    fadeElements.forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
